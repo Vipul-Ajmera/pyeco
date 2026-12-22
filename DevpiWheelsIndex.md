@@ -1,8 +1,8 @@
 # DevPi Wheels Index
 
-Last updated: December 18, 2026
+Last updated: December 22, 2026
 
-Last CVE scanned: December 18, 2026
+Last CVE scanned: December 22, 2026
 
 ---
 
@@ -26512,32 +26512,7 @@ Last CVE scanned: December 18, 2026
 >
 > **License:** `Apache-2.0`, `Apache-2.0 OR EPL-1.0`, `Artistic-2.0`, `BlueOak-1.0.0`, `BSD-2-Clause`, `BSD-2-Clause OR Apache-2.0`, `BSD-3-Clause`, `BSD-3-Clause OR Apache-2.0`, `BSD-Source-Code`, `CC-BY-3.0`, `CC0-1.0`, `GPL-2.0-only WITH Classpath-exception-2.0 OR CDDL-1.1`, `GPL-3.0-only`, `ISC`, `ISC OR MIT`, `JSON`, `MIT`, `MIT OR Apache-2.0`, `OpenSSL`, `Swift-exception`, `u-boot-exception-2.0`, `WxWindows-exception-3.1`, `Zlib`
 >
-> **CVE:** `🟠 H7 · 🟡 M6 · 🔵 L2`
->
-> <details>
-> <summary>
-> <b>View 15 CVE IDs</b>
-> </summary>
->
-> | Severity | CVE ID | Fixed in | Link |
-> |:--|:--|:-:|:-:|
-> | 🟠 High | `CVE-2026-123863` | 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123863) |
-> | 🟠 High | `CVE-2026-123864` | 22.23.5, 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123864) |
-> | 🟠 High | `CVE-2026-123865` | 22.23.5, 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123865) |
-> | 🟠 High | `CVE-2026-123866` | 22.23.5, 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123866) |
-> | 🟠 High | `CVE-2026-123872` | 22.23.5, 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123872) |
-> | 🟠 High | `CVE-2026-123874` | 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123874) |
-> | 🟠 High | `CVE-2026-126051` | 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-126051) |
-> | 🟡 Medium | `CVE-2026-123828` | 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123828) |
-> | 🟡 Medium | `CVE-2026-123867` | 22.23.5, 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123867) |
-> | 🟡 Medium | `CVE-2026-123868` | 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123868) |
-> | 🟡 Medium | `CVE-2026-123871` | 22.23.5, 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123871) |
-> | 🟡 Medium | `CVE-2026-123875` | 22.23.5, 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123875) |
-> | 🟡 Medium | `CVE-2026-123877` | 22.23.5, 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123877) |
-> | 🔵 Low | `CVE-2026-123829` | 22.23.5, 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123829) |
-> | 🔵 Low | `CVE-2026-123862` | 22.23.5, 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123862) |
->
-> </details>
+> **CVE:** `✅ None found`
 
 ---
 
