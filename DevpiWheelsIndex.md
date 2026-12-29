@@ -1,8 +1,8 @@
 # DevPi Wheels Index
 
-Last updated: December 24, 2026
+Last updated: December 29, 2026
 
-Last CVE scanned: December 24, 2026
+Last CVE scanned: December 29, 2026
 
 ---
 
@@ -12097,7 +12097,18 @@ Last CVE scanned: December 24, 2026
 >
 > **License:** `MIT`
 >
-> **CVE:** `✅ None found`
+> **CVE:** `🔴 C1`
+>
+> <details>
+> <summary>
+> <b>View 1 CVE ID</b>
+> </summary>
+>
+> | Severity | CVE ID | Fixed in | Link |
+> |:--|:--|:-:|:-:|
+> | 🔴 Critical | `CVE-2099-0001` | 2.0.14 | [View](https://nvd.nist.gov/vuln/detail/CVE-2099-0001) |
+>
+> </details>
 
 ---
 <a id="cymem-2016">
@@ -26529,11 +26540,11 @@ Last CVE scanned: December 24, 2026
 >
 > **License:** `Apache-2.0`, `Apache-2.0 OR EPL-1.0`, `Artistic-2.0`, `BlueOak-1.0.0`, `BSD-2-Clause`, `BSD-2-Clause OR Apache-2.0`, `BSD-3-Clause`, `BSD-3-Clause OR Apache-2.0`, `BSD-Source-Code`, `CC-BY-3.0`, `CC0-1.0`, `GPL-2.0-only WITH Classpath-exception-2.0 OR CDDL-1.1`, `GPL-3.0-only`, `ISC`, `ISC OR MIT`, `JSON`, `MIT`, `MIT OR Apache-2.0`, `OpenSSL`, `Swift-exception`, `u-boot-exception-2.0`, `WxWindows-exception-3.1`, `Zlib`
 >
-> **CVE:** `🟠 H7 · 🟡 M6 · 🔵 L2`
+> **CVE:** `🟠 H7 · 🟡 M6 · 🔵 L1`
 >
 > <details>
 > <summary>
-> <b>View 15 CVE IDs</b>
+> <b>View 14 CVE IDs</b>
 > </summary>
 >
 > | Severity | CVE ID | Fixed in | Link |
@@ -26551,7 +26562,6 @@ Last CVE scanned: December 24, 2026
 > | 🟡 Medium | `CVE-2026-123871` | 22.23.5, 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123871) |
 > | 🟡 Medium | `CVE-2026-123875` | 22.23.5, 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123875) |
 > | 🟡 Medium | `CVE-2026-123877` | 22.23.5, 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123877) |
-> | 🔵 Low | `CVE-2026-123829` | 22.23.5, 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123829) |
 > | 🔵 Low | `CVE-2026-123862` | 22.23.5, 24.22.3, 26.13.1 | [View](https://nvd.nist.gov/vuln/detail/CVE-2026-123862) |
 >
 > </details>
